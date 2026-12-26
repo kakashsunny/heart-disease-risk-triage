@@ -86,7 +86,7 @@ Success criteria were fixed before modelling: **4 of 5 met**. The log-loss crite
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/heart-disease-risk-triage.git
+git clone https://github.com/kakashsunny/heart-disease-risk-triage.git
 cd heart-disease-risk-triage
 pip install -r requirements.txt
 jupyter notebook notebooks/heart_disease_risk_triage.ipynb
@@ -114,8 +114,12 @@ heart-disease-risk-triage/
 
 ## Data
 
-Provided with the DataMites capstone PRCP-1016. The variables match the Cleveland heart-disease measurements (UCI repository); the original source and licence are not stated in the problem statement, so confirm them before any use beyond coursework.
+The dataset is the DataMites capstone data (PRCP-1016): 180 patients, 13 clinical features.
+
+**[Download the data (zip)](https://d3ilbtxij3aepc.cloudfront.net/projects/CDS-Capstone-Projects/PRCP-1016-HeartDieseasePred.zip)**, unzip it, and place `values.csv` and `labels.csv` in a folder named `Data` next to the notebook (`notebooks/Data/`).
 
 ## Author
 
-Built by **<Your Name>** as a capstone project. Feedback and ideas are welcome; if this was useful, a star helps others find it.
+Built by [@kakashsunny](https://github.com/kakashsunny) as a capstone project. Feedback and ideas are welcome.
+
+If this project was useful or taught you something, a star ⭐ helps others find it.
