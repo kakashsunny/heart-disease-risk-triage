@@ -1,0 +1,130 @@
+{
+  "champion": "Logistic regression (L2, default)",
+  "best_params": {},
+  "threshold": 0.12,
+  "cost_ratio_fn_to_fp": 5,
+  "n_patients": 180,
+  "n_development": 144,
+  "n_holdout": 36,
+  "nested_logloss": 0.4943190295481233,
+  "nested_auc": 0.8481570512820512,
+  "nested_auc_ci": [
+    0.7288464482736153,
+    0.9674676542904871
+  ],
+  "nested_accuracy": 0.8032840722495894,
+  "nested_sensitivity": 0.7747863247863248,
+  "nested_specificity": 0.825,
+  "baseline_logloss": 0.6870058169285292,
+  "baseline_accuracy": 0.5555555555555556,
+  "screen_best": "Soft-voting ensemble (LR + SVM + RF)",
+  "within_1se": [
+    "XGBoost (tuned)",
+    "Soft-voting ensemble (LR + SVM + RF)",
+    "Random forest (tuned)",
+    "Logistic regression (elastic-net, tuned)",
+    "LightGBM (tuned)",
+    "SVM (RBF, tuned)",
+    "Logistic regression (L2, default)",
+    "Gradient boosting (tuned)"
+  ],
+  "top_features": [
+    "num_major_vessels",
+    "thal",
+    "chest_pain_type",
+    "sex",
+    "max_heart_rate_achieved"
+  ],
+  "versions": {
+    "python": "3.13.18",
+    "sklearn": "1.9.1",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.7.0"
+  },
+  "fast_run": false,
+  "prevalence": 0.4444444444444444,
+  "best_by_logloss": "XGBoost (tuned)",
+  "calibration_slope": 0.812378993589261,
+  "ece_dev": 0.06093370962744826,
+  "cost_ratio": 5,
+  "thr_honest_sens": 0.92421875,
+  "thr_honest_spec": 0.4103125,
+  "thr_theory": 0.16666666666666666,
+  "ho_auc": 0.959375,
+  "ho_auc_ci": [
+    0.8812094907407407,
+    1.0
+  ],
+  "ho_logloss": 0.33136262513218256,
+  "ho_acc": 0.6666666666666666,
+  "ho_acc_ci": [
+    0.5,
+    0.8055555555555556
+  ],
+  "ho_sens": 1.0,
+  "ho_spec": 0.4,
+  "ho_sens_wilson": [
+    0.8063865817272802,
+    1.0
+  ],
+  "ho_spec_wilson": [
+    0.21880396741419272,
+    0.613422057684794
+  ],
+  "ho_n": 36,
+  "ho_base_logloss": 0.6869615765973233,
+  "ho_tp": 16,
+  "ho_fn": 0,
+  "ho_fp": 12,
+  "ho_tn": 8,
+  "tier_auc": [
+    0.8015945512820513,
+    0.8283333333333335,
+    0.8623878205128205
+  ],
+  "stage_thr": {
+    "A": 0.24,
+    "B": 0.18,
+    "C": 0.12
+  },
+  "stage_ho_auc": {
+    "A": 0.85,
+    "B": 0.921875,
+    "C": 0.959375
+  },
+  "p_ab": 0.28712615694832444,
+  "p_bc": 0.138850232142872,
+  "rule_auc": 0.96875,
+  "rule_dev_auc": 0.88330078125,
+  "rule_flags": [
+    "reversible thallium defect",
+    "chest pain type 4",
+    "exercise angina",
+    "one or more coloured vessels",
+    "ST slope >= 2"
+  ],
+  "fn_op": 3,
+  "fp_op": 46,
+  "n_fn_05": 18,
+  "n_fp_05": 11,
+  "lc_gain": -0.011858974358974428,
+  "all_cv_auc": 0.8787500000000001,
+  "all_cv_auc_ci": [
+    0.8178554317680659,
+    0.9396445682319344
+  ],
+  "all_cv_acc": 0.8322222222222222,
+  "all_cv_logloss": 0.4415374687131486,
+  "npv": 0.9333333333333333,
+  "ppv": 0.5703703703703704,
+  "flag_sens_all": 0.9625,
+  "flag_spec_all": 0.42000000000000004,
+  "low_rate": 0.06666666666666667,
+  "high_rate": 0.8695652173913043,
+  "low_n": 45,
+  "high_n": 69,
+  "criteria_met": 4,
+  "criteria_total": 5
+}
